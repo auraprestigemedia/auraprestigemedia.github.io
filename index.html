@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2308080A'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23C6A15B' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#08080A;
@@ -27,6 +27,7 @@
     --line:rgba(198,161,91,.22);
     --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
     --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --ar:"IBM Plex Sans Arabic","Inter",-apple-system,"Segoe UI",Tahoma,sans-serif;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -86,7 +87,7 @@
   .lede{font-size:17px;color:#BFB8AC;max-width:46ch;margin:0 0 26px}
   .lede strong{color:var(--text);font-weight:400}
   .ar-hero{
-    font-size:15px;line-height:1.9;color:var(--muted);border-right:1px solid var(--line);
+    font-family:var(--ar);font-size:15px;line-height:1.95;color:#B9B2A6;border-right:1px solid var(--line);
     padding-right:14px;margin:0 0 30px;max-width:44ch;
   }
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -182,10 +183,10 @@
     background:linear-gradient(180deg,rgba(198,161,91,.05),rgba(198,161,91,.01));
     padding:40px 34px;
   }
-  .ar h2{font-size:clamp(26px,4vw,36px)}
-  .ar p{color:#C4BDB1;font-size:16px;line-height:1.95;margin:0 0 14px;max-width:62ch;margin-inline-start:auto}
+  .ar h2{font-family:var(--ar);font-weight:400;font-size:clamp(24px,3.6vw,32px);letter-spacing:0}
+  .ar p{font-family:var(--ar);color:#C4BDB1;font-size:15.5px;line-height:2.05;margin:0 0 14px;max-width:62ch;margin-inline-start:auto}
   .ar .ar-prices{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(198,161,91,.18)}
-  .ar .ar-prices span{font-size:14px;color:#BEB7AB}
+  .ar .ar-prices span{font-family:var(--ar);font-size:13.5px;color:#BEB7AB}
   .ar .ar-prices b{color:var(--gold-hi);font-weight:400}
   @media(max-width:760px){.ar{padding:28px 22px}}
 
