@@ -73,13 +73,18 @@
   }
   .btn:hover{background:var(--gold);color:#0A0A0A}
   .btn-solid{background:var(--gold);color:#0A0A0A;border-color:var(--gold)}
+  .lbl-short{display:none}
   .btn-solid:hover{background:var(--gold-hi);border-color:var(--gold-hi);color:#0A0A0A}
   @media(max-width:760px){
     .nav a:not(.btn){display:none}
     .nav{gap:0}
-    .nav .btn{padding:10px 14px;font-size:10.5px;letter-spacing:.1em}
-    .bar{padding:10px 16px}
-    .brand-name{font-size:16px}
+    .lbl-long{display:none}
+    .lbl-short{display:inline}
+    .nav .btn{padding:10px 13px;font-size:10px;letter-spacing:.09em;white-space:nowrap}
+    .bar{padding:11px 18px;gap:10px}
+    .brand{min-width:0}
+    .brand-name{font-size:15px;letter-spacing:.12em}
+    .brand-name span{letter-spacing:.36em}
   }
 
   /* hero */
@@ -231,7 +236,7 @@
       <a href="#work">Work</a>
       <a href="#prices">Prices</a>
       <a href="#arabic" lang="ar" dir="rtl">بالعربي</a>
-      <a class="btn btn-solid" href="mailto:auraprestigemedia@gmail.com?subject=Free%2020-second%20reel">Get a free reel</a>
+      <a class="btn btn-solid" href="mailto:auraprestigemedia@gmail.com?subject=Free%2020-second%20reel"><span class="lbl-long">Get a free reel</span><span class="lbl-short">Free reel</span></a>
     </nav>
   </div>
 </header>
