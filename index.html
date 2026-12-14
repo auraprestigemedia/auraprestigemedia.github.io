@@ -74,7 +74,13 @@
   .btn:hover{background:var(--gold);color:#0A0A0A}
   .btn-solid{background:var(--gold);color:#0A0A0A;border-color:var(--gold)}
   .btn-solid:hover{background:var(--gold-hi);border-color:var(--gold-hi);color:#0A0A0A}
-  @media(max-width:760px){.nav a{display:none}.nav{gap:0}}
+  @media(max-width:760px){
+    .nav a:not(.btn){display:none}
+    .nav{gap:0}
+    .nav .btn{padding:10px 14px;font-size:10.5px;letter-spacing:.1em}
+    .bar{padding:10px 16px}
+    .brand-name{font-size:16px}
+  }
 
   /* hero */
   .hero{padding:56px 0 40px}
