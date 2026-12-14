@@ -85,6 +85,7 @@
   /* hero */
   .hero{padding:56px 0 40px}
   .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero-grid>*{min-width:0}
   h1{
     font-family:var(--serif);font-weight:300;font-size:clamp(38px,6.2vw,66px);
     line-height:1.02;letter-spacing:-.01em;margin:0 0 22px;color:#F6F1E7;
@@ -94,7 +95,7 @@
   .lede strong{color:var(--text);font-weight:400}
   .ar-hero{
     font-family:var(--ar);font-size:15px;line-height:1.95;color:#B9B2A6;border-right:1px solid var(--line);
-    padding-right:14px;margin:0 0 30px;max-width:44ch;
+    padding-right:14px;margin:0 0 30px;max-width:44ch;overflow-wrap:break-word;
   }
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
   .micro{font-size:12px;color:var(--muted);letter-spacing:.04em;margin:16px 0 0}
